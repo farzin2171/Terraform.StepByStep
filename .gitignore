@@ -42,3 +42,11 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
+
+# Credential helper scripts - these hold service principal secrets
+var.sh
+var.ps1
+*.local.ps1
+
+# Generated backend config (account names, no secrets - ignored per REMOTE-STATE.md)
+backend.hcl
